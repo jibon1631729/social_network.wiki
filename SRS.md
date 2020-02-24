@@ -5,7 +5,7 @@ Prepared by
 Touheed Rahman(1621365042),
 Md.Riazul Alam(1722107042),
 Fazhnul Islam Chowdhury(1631641042),
-Md.Omar Januk Chowdhury(1631729042)
+Md.Omar Faruk Chowdhury(1631729042)
 North South University
 CSE327
 17. February 2020
@@ -47,7 +47,7 @@ Revision Date Author(s) Description
 1.0 16.02.2020 Fazhnul Islam
 Chowdhury
 - 1631641042,
-Md.omar Januk
+Md.omar Faruk
 Chowdhury -
 1631729042
 Chapter 1 - Introduction
